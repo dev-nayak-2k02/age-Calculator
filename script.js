@@ -8,5 +8,5 @@ btn.addEventListener('click', (event)=>{
 
 function ageCalculator(){
     const today = new Date();
-    let age = 
+    let age = Date.now();
 }
