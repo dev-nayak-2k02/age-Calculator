@@ -1,12 +1,23 @@
-let btn = document.querySelector('button');
-let inp = document.querySelector('#dob');
+// let btn = document.querySelector('button');
+// let inp = document.querySelector('#dob');
 
 
-btn.addEventListener('click', (event)=>{
-    console.dir(inp.value)
-})
+// btn.addEventListener('click', (event)=>{
+//     console.dir(inp.value)
+// })
 
-function ageCalculator(){
-    const today = new Date();
-    let age = Date.now();
+// function ageCalculator(){
+//     const today = new Date();
+//     let age = Date.now();
+// }
+
+
+
+let obj = {
+  age: 12,
+  name: 'devPrasanna'
+};
+function show(city){
+  console.log(this.age, this.name, city);
 }
+show.call(obj, 'Delhi');
