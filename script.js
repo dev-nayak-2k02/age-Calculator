@@ -2,7 +2,7 @@ let btn = document.querySelector("button");
 let inp = document.querySelector("#dob");
 btn.addEventListener("click", (event) => {
   let data = inp.value.split("-");
-  ageCalculator(data);
+  document.body.querySelector('span').textContent = `${ageCalculator(data)}`
 });
 
 function ageCalculator(data) {
